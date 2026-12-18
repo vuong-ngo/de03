@@ -36,7 +36,7 @@ HTML = """
         </tr>
         {% endfor %}
     </table>
-    <h1>Ca 2</h1>
+    <h1>Ca 2 bfkahk</h1>
 </body>
 </html>
 """
